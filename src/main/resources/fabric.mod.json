@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "dabroclient",
+  "version": "${version}",
+  "name": "DaBro Client",
+  "description": "A client-side auction assistant and customisable DaBro menu.",
+  "authors": ["DaBro"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": { "client": ["net.dabro.client.DaBroClient"] },
+  "depends": {
+    "fabricloader": ">=0.17.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
